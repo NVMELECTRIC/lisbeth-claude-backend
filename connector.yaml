@@ -1,0 +1,6 @@
+id: "custom.claude-backend"
+title: "Claude Backend"
+description: "Drive Claude Code 2.1.341 from the terminal as Muse's backend worker, with the Tryton method mods loaded and the Trytond surface MCP attached: describe, search, create, write, workflow, pin, extract_module, check_patch_fit."
+include_in_prompt: true
+require_auth: true
+aliases: ["Claude Code Backend", "Lisbeth Claude Backend"]

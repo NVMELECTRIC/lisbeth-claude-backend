@@ -1,0 +1,6 @@
+receipts/
+__pycache__/
+*.pyc
+.env
+*key*.json
+storage-state.json

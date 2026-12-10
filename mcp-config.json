@@ -1,0 +1,1 @@
+{"mcpServers":{"trytond-surface":{"args":["/home/hatch/workspace/tryton-surface-test/trytond_patch_mcp.py"],"command":"/home/hatch/workspace/tryton-surface-test/.venv/bin/python","env":{"SURFACES_DIR":"/home/hatch/workspace/tryton-surface-test/surfaces","TRYTOND_CONFIG":"/home/hatch/workspace/tryton-surface-test/trytond.conf","TRYTOND_DB":"trytond_agent","TRYTOND_USER_ID":"1"}}}}
