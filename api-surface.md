@@ -100,3 +100,13 @@ client's stated policy, not a live proof.
 Nothing in this repo emulates the Anthropic API. The driver, the manifest,
 and this surface doc are the connector; the model behind Claude Code comes
 from Anthropic, through one of the two routes above.
+
+## Extended recon — see recon/
+
+Seven lanes, full scope, no narrow cuts: `recon/auth.md`,
+`recon/transport.md`, `recon/messages-protocol.md`, `recon/models.md`,
+`recon/sessions-telemetry.md`, `recon/batches-async.md`,
+`recon/guards-policy.md`, indexed by `recon/README.md` — 4,213 lines, 785
+VERIFIED / 105 UNVERIFIED claims, plus a zstd carve that recovered the
+Managed Agents doc set including Scheduled Deployments. The verdict above
+is unchanged by the extended recon.
